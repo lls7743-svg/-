@@ -19,5 +19,15 @@
     "pnl": 600.0,
     "reason": "day_trade_close",
     "entry_price": 1294.5
+  },
+  {
+    "time": "2026-12-28T12:57:49.306014+09:00",
+    "symbol": "8628.T",
+    "side": "BUY",
+    "qty": 200,
+    "price": 965.0,
+    "cash_after": 807600.0,
+    "pnl": null,
+    "reason": "golden_cross"
   }
 ]

@@ -1,7 +1,14 @@
 {
-  "cash": 1000600.0,
+  "cash": 807600.0,
   "initial_cash": 1000000.0,
   "realized_pnl": 600.0,
-  "positions": {},
-  "last_updated": "2026-12-25T12:55:57.902016+09:00"
+  "positions": {
+    "8628.T": {
+      "qty": 200,
+      "entry_price": 965.0,
+      "entry_time": "2026-12-28T12:57:49.306014+09:00",
+      "highwater": 965.0
+    }
+  },
+  "last_updated": "2026-12-28T12:57:49.306014+09:00"
 }
