@@ -29,5 +29,16 @@
     "cash_after": 807600.0,
     "pnl": null,
     "reason": "golden_cross"
+  },
+  {
+    "time": "2026-12-30T13:14:56.937405+09:00",
+    "symbol": "8628.T",
+    "side": "SELL",
+    "qty": 200,
+    "price": 975.0,
+    "cash_after": 1002600.0,
+    "pnl": 2000.0,
+    "reason": "dead_cross",
+    "entry_price": 965.0
   }
 ]
